@@ -20,7 +20,7 @@ export default function Sidebar() {
           <li><a href="#end">End</a></li>
         </ul>
         <p className='ps-3'><a href="#smartyoungbc">Back to Top</a></p>
-        <p className='ps-3'>Share: <a href='https://twitter.com/intent/tweet?text=https%3A//www.smartyoungbc.com/' target='_blank'>Twitter</a>, <a href='https://www.facebook.com/sharer/sharer.php?u=https%3A//www.smartyoungbc.com/' target='_blank'>Facebook</a>, <a href='mailto:?subject=Smart%20Young%20BC&body=https%3A%2F%2Fwww.smartyoungbc.com%2F' target='_blank'>Email</a></p>
+        <p className='ps-3'>Share: <a href='https://twitter.com/intent/tweet?text=https%3A//smartyoungbc.ianvanagas.com/' target='_blank'>Twitter</a>, <a href='https://www.facebook.com/sharer/sharer.php?u=https%3A//smartyoungbc.ianvanagas.com/' target='_blank'>Facebook</a>, <a href='mailto:?subject=Smart%20Young%20BC&body=https%3A%2F%2Fsmartyoungbc.ianvanagas.com%2F' target='_blank'>Email</a></p>
       </div>
     </div>
   )
