@@ -102,7 +102,7 @@ export default function Body() {
         <li>Entertainment, Metaverse: Thinkific, EA, Phoenix Labs, Ziva Dynamics, Overstory Media Group, ILM, Atomic Cartoons, VR/AR industry, movies/VFX</li>
         <li>What are the resource companies of the future?</li>
       </ul>
-      <p><a href='https://docs.google.com/spreadsheets/d/1SMy4EziCFdlHskazEoFTjDqh_nk2q8iSQqcZtXZ-sSc/edit?usp=sharing' target='_blank'>Updated list and links to BC's companies of the future</a>. Send me an <a href='mailto:ianvanagas@gmail.com?subject=Smart%20Young%20BC%20Company%20Recommendation' target='_blank'>email</a> if you have recommendations for more.</p>
+      <p><a href='https://docs.google.com/spreadsheets/d/1SMy4EziCFdlHskazEoFTjDqh_nk2q8iSQqcZtXZ-sSc/edit?usp=sharing' target='_blank'>Updated list and links to BC's companies of the future</a>. Send me an <a href='mailto:hi@ianvanagas.com?subject=Smart%20Young%20BC%20Company%20Recommendation' target='_blank'>email</a> if you have recommendations for more.</p>
       <div className='w-100 text-center'>
         <Image src={futureCompanies} alt='BC Companies of the future' style={{width: '100%', height: 'auto'}}/>
       </div>
@@ -246,7 +246,7 @@ export default function Body() {
         <li>Lobby the government to deregulate housing, improve internet access, invest in communities of the future, provide funding to young people, and support and streamline more high skill immigration. An email to a city councillor, mayor, <a href='https://www.leg.bc.ca/learn-about-us/members'>MLA</a>, or <a href='https://www.ourcommons.ca/members/en'>MP</a> goes a long way (they get less thoughtful comments than you expect). Make sure to follow up.</li>
       </ol>
       <h1 id='end'>End</h1>
-      <p>If you've made it this far, I'd love to hear from you. <a href='mailto:ianvanagas@gmail.com?subject=Smart%20Young%20BC' target='_blank'>Email</a> or <a href='https://twitter.com/IanVanagas' target='_blank'>message me</a> any feedback or ideas you have or if you'd like to meet to talk more about this (I respond to every message). My goal is to increase the number of smart young people in BC, and I want the best ideas to help do that. If you are taking any of the actions above, let me know how it goes.</p>
+      <p>If you've made it this far, I'd love to hear from you. <a href='mailto:hi@ianvanagas.com?subject=Smart%20Young%20BC' target='_blank'>Email</a> or <a href='https://twitter.com/IanVanagas' target='_blank'>message me</a> any feedback or ideas you have or if you'd like to meet to talk more about this (I respond to every message). My goal is to increase the number of smart young people in BC, and I want the best ideas to help do that. If you are taking any of the actions above, let me know how it goes.</p>
       <p>Add your email below to get more updates:</p>
       <iframe src="https://smartyoungbc.substack.com/embed" className='w-100' height="320" style={{border:"1px solid #EEE", background:"white", frameborder:"0", scrolling:"no"}}></iframe>
       <p>Thanks to Thomas Hollands, Georgiy Sekretaryuk, Arthur Lee, Mihai Lapuste, and Luisa Muniz for their feedback, recommendations, and encouragement.</p>
