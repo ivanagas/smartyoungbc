@@ -8,17 +8,17 @@
     "export": "next export"
   },
   "dependencies": {
-    "bootstrap": "^5.3.3",
-    "next": "^16.4.5",
+    "bootstrap": "^5.3.9",
+    "next": "^16.5.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "overrides": {
     "sharp": "$sharp",
     "postcss": "^8.5.25"
   },
   "devDependencies": {
-    "@netlify/plugin-nextjs": "^5.7.3"
+    "@netlify/plugin-nextjs": "^5.16.14"
   }
 }
